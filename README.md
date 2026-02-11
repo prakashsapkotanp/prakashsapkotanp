@@ -1,16 +1,26 @@
-## Hi there 👋
+# Prakash Sapkota
 
-<!--
-**prakashsapkotanp/prakashsapkotanp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer | .NET Ecosystem & Modern Web**
 
-Here are some ideas to get you started:
+Building scalable enterprise systems with a focus on performance and reliability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💻 Tech Stack
+
+**Backend:** C# · ASP.NET Core · .NET 8 · Entity Framework · Spring Boot  
+**Frontend:** Angular · TypeScript · JavaScript  
+**Data & DevOps:** SQL Server · MySQL · Azure DevOps · Git · RESTful APIs
+
+## 🚀 Current Focus
+
+Deep-diving into .NET 8, advanced system design, and cloud-native architecture patterns.
+
+---
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/prakashsapkotanp)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sapkotaprakash2017@yahoo.com)
+
+</div>
